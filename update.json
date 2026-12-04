@@ -1,32 +1,32 @@
 {
-  "version": "5.5.499.1342",
+  "version": "5.5.499.1343",
   "mandatory": false,
-  "notes": "- До 60 одновременных аудиозагрузок, включая восстановление из облака.\n- При ошибке скачивание повторяется с новой ссылкой; исправлена загрузка неполных файлов.\n- Улучшено восстановление музыки из старых облачных копий и сохранение списка скачанного.\n- Общие плейлисты открываются без входа; улучшена стабильность импорта.\n- Песни доступны сразу после сохранения аудио, обложки догружаются отдельно.",
+  "notes": "- Если исходная запись YouTube недоступна, AmorX автоматически ищет доступную версию по названию, исполнителю и длительности.\n- Учитываются замедленные версии, ремиксы и концертные записи; поток проверяется перед скачиванием.\n- Успешная замена сохраняется в скачанном и плейлисте AmorX и используется при следующих резервных копиях.\n- Работает при обычном скачивании, загрузке плейлиста и восстановлении из облака. До 60 аудиозагрузок одновременно.",
   "apk": {
     "arm64-v8a": {
-      "url": "https://github.com/MRX2827/amorxsyte/releases/download/5.5.499.1342/AmorX-5.5.499.1342-githubRelease-arm64-v8a.apk",
-      "size": 25301063,
-      "sha256": "7cd0b9275eb26d8662c970ca84066d1df515229a58c87148b9a0a6959468663b"
+      "url": "https://github.com/MRX2827/amorxsyte/releases/download/5.5.499.1343/AmorX-5.5.499.1343-githubRelease-arm64-v8a.apk",
+      "size": 25317447,
+      "sha256": "cc2af1ff3b384eb97da347d1d2100aaf098982853d778dd0641b31bf0e816ee1"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/MRX2827/amorxsyte/releases/download/5.5.499.1342/AmorX-5.5.499.1342-githubRelease-armeabi-v7a.apk",
-      "size": 24755557,
-      "sha256": "0b70809b0b18a6caf2f45cd77758f371c536d490afa18dd6a518e1107d623968"
+      "url": "https://github.com/MRX2827/amorxsyte/releases/download/5.5.499.1343/AmorX-5.5.499.1343-githubRelease-armeabi-v7a.apk",
+      "size": 24771941,
+      "sha256": "1213b88f1aeac306e288ddc42a0b53a9c5d9dbc7397274498aab801a7df61a8f"
     },
     "x86": {
-      "url": "https://github.com/MRX2827/amorxsyte/releases/download/5.5.499.1342/AmorX-5.5.499.1342-githubRelease-x86.apk",
-      "size": 25257581,
-      "sha256": "98aa016f30030003d2dff7da7627a4778a6919a4e4f90b99f5f619fac55448f4"
+      "url": "https://github.com/MRX2827/amorxsyte/releases/download/5.5.499.1343/AmorX-5.5.499.1343-githubRelease-x86.apk",
+      "size": 25273965,
+      "sha256": "89e0a7209bafc83cb3f726dbc5f90a029ff75d846d46fb10309c70af45a85df4"
     },
     "x86_64": {
-      "url": "https://github.com/MRX2827/amorxsyte/releases/download/5.5.499.1342/AmorX-5.5.499.1342-githubRelease-x86_64.apk",
-      "size": 25395510,
-      "sha256": "9f650b279e3fa9605d37f4075e23f29b5bf0f6f371e1cc61ff334e4402a60b22"
+      "url": "https://github.com/MRX2827/amorxsyte/releases/download/5.5.499.1343/AmorX-5.5.499.1343-githubRelease-x86_64.apk",
+      "size": 25411894,
+      "sha256": "be3b42eeaca2ff5d6836e67ebcc11f1f500fc3c23e81174c0d2a9790c1dbe60b"
     },
     "universal": {
-      "url": "https://github.com/MRX2827/amorxsyte/releases/download/5.5.499.1342/AmorX-5.5.499.1342-githubRelease.apk",
-      "size": 33063915,
-      "sha256": "f91b70ed915d96470dd2907784d213d5966a2930a172bb40f41f33fb65a6fed5"
+      "url": "https://github.com/MRX2827/amorxsyte/releases/download/5.5.499.1343/AmorX-5.5.499.1343-githubRelease.apk",
+      "size": 33080299,
+      "sha256": "23c7be793db5856aef03dc1e5fe8e3859e752c0625e654491af32dafdf9dc26f"
     }
   }
 }
